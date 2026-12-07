@@ -1,0 +1,70 @@
+// Clases con campos, constructores, metodos de objeto y Lela' (this).
+// El programa empieza en la clase Programa, no en la primera clase.
+Xook Persona {
+    Ma' K'aj óol Jok'enjok' nombre;      // privado
+    Ma' K'aj óol MúulXook edad;
+    Wa'atal MúulXook total = 0;          // campo de la clase (static)
+
+    // Constructor: se llama igual que la clase
+    K'aj óol Persona(Jok'enjok' nombre, MúulXook edad) {
+        Lela'.nombre = nombre;
+        Lela'.edad = edad;
+        total++;
+    }
+
+    // Otro constructor (sobrecarga)
+    K'aj óol Persona(Jok'enjok' nombre) {
+        Lela'.nombre = nombre;
+        edad = 0;
+        total += 1;
+    }
+
+    K'aj óol Jok'enjok' getNombre() { Suut nombre; }
+    K'aj óol MúulXook getEdad() { Suut edad; }
+
+    K'aj óol Jool cumplirAnios() {
+        edad++;
+    }
+
+    K'aj óol Jaajil esMayor() {
+        Suut edad >= 18;
+    }
+
+    K'aj óol Jool presentar() {
+        Páak ich.E'es("Teen " + nombre + ", yaan " + edad + " ja'abo'ob"
+                      + (esMayor() ? " (nojoch)" : " (chichan)"));
+    }
+}
+
+Xook Cuenta {
+    Xet'Xook saldo;
+    K'aj óol Cuenta() { saldo = 100.0; }
+    K'aj óol Jool depositar(Xet'Xook cantidad) { saldo += cantidad; }
+    K'aj óol Jaajil retirar(Xet'Xook cantidad) {
+        Wáa (cantidad > saldo) Suut Tuus;
+        saldo -= cantidad;
+        Suut Jaaj;
+    }
+}
+
+K’aj óol Xook Programa {
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        Persona ana = Túumben Persona("Ana", 17);
+        Persona luis = Túumben Persona("Luis");
+        ana.presentar();
+        ana.cumplirAnios();
+        ana.presentar();
+        luis.presentar();
+        Páak ich.E'es("Personas creadas: " + Persona.total);
+
+        Cuenta c = Túumben Cuenta();
+        c.depositar(50);
+        Páak ich.E'es("Saldo: " + c.saldo);
+        Páak ich.E'es("Retirar 500: " + c.retirar(500));
+        Páak ich.E'es("Retirar 30.5: " + c.retirar(30.5));
+        Páak ich.E'es("Saldo: " + c.saldo);
+
+        Persona nadie = Mixba'al;
+        Wáa (nadie == Mixba'al) Páak ich.E'es("nadie es Mixba'al (null)");
+    }
+}

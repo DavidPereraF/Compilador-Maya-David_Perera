@@ -1,0 +1,52 @@
+// Metodos Wa'atal (static) con parametros, Suut (return), recursion y sobrecarga
+K’aj óol Xook Metodos {
+
+    // Suma dos numeros enteros
+    Wa'atal MúulXook sumar(MúulXook a, MúulXook b) {
+        Suut a + b;
+    }
+
+    // Mismo nombre, otros tipos (sobrecarga)
+    Wa'atal Xet'Xook sumar(Xet'Xook a, Xet'Xook b) {
+        Suut a + b;
+    }
+
+    // Recursion: n! = n * (n-1)!
+    Wa'atal MúulXook factorial(MúulXook n) {
+        Wáa (n <= 1) Suut 1;
+        Suut n * factorial(n - 1);
+    }
+
+    Wa'atal MúulXook fibonacci(MúulXook n) {
+        Wáa (n < 2) { Suut n; }
+        Suut fibonacci(n - 1) + fibonacci(n - 2);
+    }
+
+    Wa'atal Jaajil esPar(MúulXook n) {
+        Suut n % 2 == 0;
+    }
+
+    Wa'atal Jok'enjok' saludo(Jok'enjok' nombre) {
+        Suut "Ba'ax ka wa'alik, " + nombre + "!";
+    }
+
+    // Jool (void): no regresa nada
+    Wa'atal Jool linea() {
+        Páak ich.E'es("----------------");
+    }
+
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        linea();
+        Páak ich.E'es("sumar(4, 5) = " + sumar(4, 5));
+        Páak ich.E'es("sumar(1.5, 2.25) = " + sumar(1.5, 2.25));
+        Páak ich.E'es("factorial(5) = " + factorial(5));
+        Páak ich.Ts'íib("fibonacci: ");
+        Tia'al (MúulXook i = 0; i < 10; i++) {
+            Páak ich.Ts'íib(fibonacci(i) + " ");
+        }
+        Páak ich.E'es();
+        Páak ich.E'es("esPar(7) = " + esPar(7));
+        Páak ich.E'es(saludo("Juan"));
+        linea();
+    }
+}

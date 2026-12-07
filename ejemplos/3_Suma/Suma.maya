@@ -1,0 +1,12 @@
+//Suma de 2 numeros con variables numero1=10 numero 2= 20
+K’aj óol Xook Chuun {
+	 K’aj óol Wa'atal Jool Chuun( Jok’enjok’ [] na'at) {
+		 MúulXook Xook1 = 10;
+		 MúulXook Xook2 = 20;
+		
+		 MúulXook UP'aatil	= Xook1 + Xook2;
+		
+		 Páak ich.E'es( “Uxookile: ” + UP'aatil);
+
+	}
+}

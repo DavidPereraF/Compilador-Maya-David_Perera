@@ -1,0 +1,8 @@
+// Error lexico: el simbolo @ no existe en el lenguaje
+K’aj óol Xook Lexico {
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        MúulXook precio = 50;
+        MúulXook total = precio @ 2;
+        Páak ich.E'es(total);
+    }
+}

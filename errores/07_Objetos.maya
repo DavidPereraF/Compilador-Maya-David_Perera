@@ -1,0 +1,17 @@
+// Error semantico: clases, constructores y campos privados
+Xook Persona {
+    Ma' K'aj óol MúulXook edad;
+    MúulXook altura;
+
+    K'aj óol Persona(MúulXook e) { edad = e; }
+}
+
+K’aj óol Xook Objetos {
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        Persona p = Túumben Persona();
+        Persona q = Túumben Persona(20);
+        Páak ich.E'es(q.edad);
+        Animal a = Túumben Animal();
+        Páak ich.E'es(altura);
+    }
+}

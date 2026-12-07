@@ -1,0 +1,13 @@
+//Ejemplo if else
+K’aj óol Xook Chuun {
+K’aj óol Wa'atal Jool Chuun( Jok’enjok’ [] na'at) {
+MúulXook Ja’abil = 18;
+
+Wáa (Ja’abil >= 18){
+PáakIch.E'es( "Ts'o'ok a nojochtal“ );
+
+} WáaMa’{
+Páak Ich.E'es( "Chichan máakech“ );
+}
+}
+}

@@ -1,0 +1,10 @@
+// Error semantico: tipos que no coinciden
+K’aj óol Xook TiposIncorrectos {
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        MúulXook edad = "veinte";
+        Jaajil activo = 1;
+        Jok'enjok' nombre = "Ana";
+        MúulXook resta = nombre - 1;
+        Wáa (edad) Páak ich.E'es("si");
+    }
+}

@@ -1,0 +1,49 @@
+// Ka'alikil (while), Beet ... Ka'alikil (do-while), Xu'ul (break), Máan (continue)
+K’aj óol Xook Ciclos {
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        // while: cuenta regresiva
+        MúulXook n = 5;
+        Ka'alikil (n > 0) {
+            Páak ich.Ts'íib(n + " ");
+            n--;
+        }
+        Páak ich.E'es("¡despegue!");
+
+        // do-while: se ejecuta al menos una vez
+        MúulXook x = 10;
+        Beet {
+            Páak ich.E'es("Beet: x = " + x);
+            x++;
+        } Ka'alikil (x < 3);
+
+        // for con Máan (continue): solo impares
+        Páak ich.Ts'íib("Impares: ");
+        Tia'al (MúulXook i = 1; i <= 10; i++) {
+            Wáa (i % 2 == 0) Máan;
+            Páak ich.Ts'íib(i + " ");
+        }
+        Páak ich.E'es();
+
+        // ciclo infinito con Xu'ul (break)
+        MúulXook suma = 0, k = 0;
+        Ka'alikil (Jaaj) {
+            k++;
+            suma += k;
+            Wáa (suma > 20) Xu'ul;
+        }
+        Páak ich.E'es("1+2+...+" + k + " = " + suma);
+
+        // ciclos anidados: tabla de multiplicar
+        Tia'al (MúulXook i = 1; i <= 3; i++) {
+            Tia'al (MúulXook j = 1; j <= 3; j++) {
+                Páak ich.Ts'íib(i + "x" + j + "=" + (i * j) + "\t");
+            }
+            Páak ich.E'es();
+        }
+
+        // for con dos variables
+        Tia'al (MúulXook a = 0, b = 10; a < b; a += 3, b -= 3) {
+            Páak ich.E'es("a=" + a + " b=" + b);
+        }
+    }
+}

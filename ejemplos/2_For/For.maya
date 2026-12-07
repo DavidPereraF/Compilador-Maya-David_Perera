@@ -1,0 +1,8 @@
+// For: imprime del 1 al 5
+K’aj óol Xook Ciclo {
+     K’aj óol Wa'atal Jool Chuun( Jok’enjok’ [] na'at) {
+         Tia'al (MúulXook i = 1; i < 6; i++){
+             Páak ich.E'es(i);
+         }
+    }
+}

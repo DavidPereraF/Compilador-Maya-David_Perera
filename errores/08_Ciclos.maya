@@ -1,0 +1,15 @@
+// Error semantico: Xu'ul fuera de un ciclo y codigo que nunca se ejecuta
+K’aj óol Xook Ciclos {
+    Wa'atal MúulXook primero() {
+        Suut 1;
+        Páak ich.E'es("esto nunca se ve");
+    }
+
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        Xu'ul;
+        Tia'al (MúulXook i = 0; i < 3; i++) {
+            Páak ich.E'es(i);
+        }
+        Páak ich.E'es(i);
+    }
+}

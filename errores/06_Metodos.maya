@@ -1,0 +1,16 @@
+// Error semantico: problemas con metodos
+K’aj óol Xook Metodos {
+    Wa'atal MúulXook doble(MúulXook n) {
+        MúulXook r = n * 2;
+    }
+
+    Wa'atal MúulXook sumar(MúulXook a, MúulXook b) {
+        Suut a + b;
+    }
+
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        Páak ich.E'es(sumar(1, 2, 3));
+        Páak ich.E'es(sumar("uno", 2));
+        Páak ich.E'es(restar(5, 2));
+    }
+}

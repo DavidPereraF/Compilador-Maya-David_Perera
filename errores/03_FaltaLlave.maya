@@ -1,0 +1,8 @@
+// Error sintactico: falta cerrar la llave del Wáa
+K’aj óol Xook FaltaLlave {
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        MúulXook edad = 20;
+        Wáa (edad >= 18) {
+            Páak ich.E'es("Mayor de edad");
+    }
+}

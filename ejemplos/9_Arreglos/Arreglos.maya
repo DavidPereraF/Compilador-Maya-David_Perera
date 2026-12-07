@@ -1,0 +1,57 @@
+// Arreglos: crear, recorrer, Chowakil (length), ordenar
+K’aj óol Xook Arreglos {
+
+    Wa'atal MúulXook sumar(MúulXook[] lista) {
+        MúulXook s = 0;
+        Tia'al (MúulXook i = 0; i < lista.Chowakil; i++) s += lista[i];
+        Suut s;
+    }
+
+    Wa'atal Jool ordenar(MúulXook[] v) {           // burbuja
+        Tia'al (MúulXook i = 0; i < v.Chowakil - 1; i++) {
+            Tia'al (MúulXook j = 0; j < v.Chowakil - 1 - i; j++) {
+                Wáa (v[j] > v[j + 1]) {
+                    MúulXook tmp = v[j];
+                    v[j] = v[j + 1];
+                    v[j + 1] = tmp;
+                }
+            }
+        }
+    }
+
+    Wa'atal Jool mostrar(MúulXook[] v) {
+        Páak ich.Ts'íib("[");
+        Tia'al (MúulXook i = 0; i < v.Chowakil; i++) {
+            Páak ich.Ts'íib(v[i]);
+            Wáa (i < v.Chowakil - 1) Páak ich.Ts'íib(", ");
+        }
+        Páak ich.E'es("]");
+    }
+
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        MúulXook[] numeros = {7, 3, 9, 1, 5};
+        mostrar(numeros);
+        Páak ich.E'es("suma = " + sumar(numeros));
+        ordenar(numeros);
+        mostrar(numeros);
+
+        MúulXook[] cuadrados = Túumben MúulXook[5];
+        Tia'al (MúulXook i = 0; i < cuadrados.Chowakil; i++) cuadrados[i] = i * i;
+        mostrar(cuadrados);
+        cuadrados[2] += 100;
+        Páak ich.E'es("cuadrados[2] = " + cuadrados[2]);
+
+        Jok'enjok'[] dias = {"Lunes", "Martes", "Miercoles"};
+        Tia'al (MúulXook i = 0; i < dias.Chowakil; i++) Páak ich.E'es(i + ": " + dias[i]);
+
+        Xet'Xook[] notas = {8.5, 9.0, 7.25};
+        Xet'Xook promedio = 0;
+        Tia'al (MúulXook i = 0; i < notas.Chowakil; i++) promedio += notas[i];
+        promedio /= notas.Chowakil;
+        Páak ich.E'es("promedio = " + promedio);
+
+        Jaajil[] focos = Túumben Jaajil[3];
+        focos[1] = Jaaj;
+        Páak ich.E'es("focos: " + focos[0] + " " + focos[1] + " " + focos[2]);
+    }
+}

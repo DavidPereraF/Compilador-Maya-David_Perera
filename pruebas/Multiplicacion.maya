@@ -1,0 +1,15 @@
+// Multiplicacion y operaciones combinadas
+K’aj óol Xook Multiplicacion {
+    K’aj óol Wa'atal Jool Chuun( Jok’enjok’ [] na'at) {
+        MúulXook a = 7;
+        MúulXook b = 6;
+        MúulXook resultado = a * b;
+        Páak ich.E'es( “7 x 6 = ” + resultado );
+
+        MúulXook combinado = (a + b) * 2 - 1;
+        Páak ich.E'es( “(7 + 6) x 2 - 1 = ” + combinado );
+
+        Jok’enjok’ mensaje = “Resultado final: ” + resultado;
+        Páak ich.E'es( mensaje );
+    }
+}

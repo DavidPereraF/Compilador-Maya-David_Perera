@@ -1,0 +1,9 @@
+// Suma de dos numeros
+K’aj óol Xook Suma {
+    K’aj óol Wa'atal Jool Chuun( Jok’enjok’ [] na'at) {
+        MúulXook jun = 5;
+        MúulXook ka'a = 3;
+        MúulXook total = jun + ka'a;
+        Páak ich.E'es( “La suma es: ” + total );
+    }
+}

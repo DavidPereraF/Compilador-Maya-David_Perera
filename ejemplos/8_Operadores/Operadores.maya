@@ -1,0 +1,49 @@
+// Todos los operadores: aritmeticos, comparacion, logicos, asignacion, ++ --, ternario, conversion
+K’aj óol Xook Operadores {
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        MúulXook a = 17, b = 5;
+        Páak ich.E'es("a + b = " + (a + b));
+        Páak ich.E'es("a - b = " + (a - b));
+        Páak ich.E'es("a * b = " + (a * b));
+        Páak ich.E'es("a / b = " + (a / b));
+        Páak ich.E'es("a % b = " + (a % b));
+        Páak ich.E'es("-a = " + -a);
+        Páak ich.E'es("precedencia 2 + 3 * 4 = " + (2 + 3 * 4));
+        Páak ich.E'es("(2 + 3) * 4 = " + ((2 + 3) * 4));
+
+        Xet'Xook pi = 3.1416, r = 2;
+        Páak ich.E'es("area = " + pi * r * r);
+        Páak ich.E'es("a / 2.0 = " + a / 2.0);
+        Páak ich.E'es("(MúulXook) 9.99 = " + (MúulXook) 9.99);
+        Páak ich.E'es("(Xet'Xook) a / b = " + (Xet'Xook) a / b);
+
+        Páak ich.E'es("a > b: " + (a > b) + "  a < b: " + (a < b));
+        Páak ich.E'es("a >= 17: " + (a >= 17) + "  b <= 4: " + (b <= 4));
+        Páak ich.E'es("a == 17: " + (a == 17) + "  a != 17: " + (a != 17));
+        Páak ich.E'es("pi > 3: " + (pi > 3));
+
+        Jaajil p = Jaaj, q = Tuus;
+        Páak ich.E'es("p && q = " + (p && q) + "  p || q = " + (p || q) + "  !p = " + !p);
+        Wáa (a > 10 && b > 10) Páak ich.E'es("los dos > 10");
+        WáaMa' Wáa (a > 10 || b > 10) Páak ich.E'es("al menos uno > 10");
+        WáaMa' Páak ich.E'es("ninguno > 10");
+
+        MúulXook c = 10;
+        c += 5;  Páak ich.E'es("c += 5  -> " + c);
+        c -= 3;  Páak ich.E'es("c -= 3  -> " + c);
+        c *= 2;  Páak ich.E'es("c *= 2  -> " + c);
+        c /= 4;  Páak ich.E'es("c /= 4  -> " + c);
+        c %= 4;  Páak ich.E'es("c %= 4  -> " + c);
+        c++;     Páak ich.E'es("c++     -> " + c);
+        --c;     Páak ich.E'es("--c     -> " + c);
+
+        Jok'enjok' t = "Maya";
+        t += " " + 2026;
+        Páak ich.E'es(t + " tiene " + t.Chowakil() + " letras");
+        Páak ich.E'es("t == \"Maya 2026\": " + (t == "Maya 2026"));
+
+        MúulXook mayor = a > b ? a : b;
+        Páak ich.E'es("mayor = " + mayor);
+        Páak ich.E'es(a % 2 == 0 ? "a es par" : "a es impar");
+    }
+}

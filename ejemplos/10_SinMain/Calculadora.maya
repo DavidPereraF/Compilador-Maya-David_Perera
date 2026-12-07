@@ -1,0 +1,50 @@
+// Una clase SIN Chuun (main): solo guarda metodos que usan otras clases.
+// El programa empieza en la clase que SI tiene Chuun, aunque este al final.
+Xook Calculadora {
+    Wa'atal Xet'Xook PI = 3.14159;
+
+    Wa'atal MúulXook potencia(MúulXook base, MúulXook exp) {
+        MúulXook r = 1;
+        Tia'al (MúulXook i = 0; i < exp; i++) r *= base;
+        Suut r;
+    }
+
+    Wa'atal Xet'Xook circulo(Xet'Xook radio) { Suut PI * radio * radio; }
+
+    Wa'atal MúulXook mcd(MúulXook a, MúulXook b) {
+        Ka'alikil (b != 0) {
+            MúulXook t = b;
+            b = a % b;
+            a = t;
+        }
+        Suut a;
+    }
+
+    Wa'atal Jaajil esPrimo(MúulXook n) {
+        Wáa (n < 2) Suut Tuus;
+        Tia'al (MúulXook d = 2; d * d <= n; d++)
+            Wáa (n % d == 0) Suut Tuus;
+        Suut Jaaj;
+    }
+}
+
+Xook Contador {
+    MúulXook valor;
+    K'aj óol Jool sumar() { valor++; }
+}
+
+K’aj óol Xook Inicio {
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        Páak ich.E'es("2^10 = " + Calculadora.potencia(2, 10));
+        Páak ich.E'es("area r=2: " + Calculadora.circulo(2));
+        Páak ich.E'es("mcd(48, 36) = " + Calculadora.mcd(48, 36));
+        Páak ich.Ts'íib("primos < 30: ");
+        Tia'al (MúulXook i = 0; i < 30; i++)
+            Wáa (Calculadora.esPrimo(i)) Páak ich.Ts'íib(i + " ");
+        Páak ich.E'es();
+
+        Contador c = Túumben Contador();     // sin constructor: se crea uno vacio
+        Tia'al (MúulXook i = 0; i < 3; i++) c.sumar();
+        Páak ich.E'es("contador = " + c.valor);
+    }
+}

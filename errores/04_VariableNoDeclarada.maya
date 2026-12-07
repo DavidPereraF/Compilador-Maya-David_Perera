@@ -1,0 +1,8 @@
+// Error semantico: se usa una variable que no existe y otra repetida
+K’aj óol Xook VariableNoDeclarada {
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        MúulXook jun = 5;
+        MúulXook jun = 7;
+        Páak ich.E'es(jun + ka'a);
+    }
+}

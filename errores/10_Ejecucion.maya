@@ -1,0 +1,9 @@
+// Compila sin errores, pero falla al EJECUTARSE (lo detecta la JVM)
+K’aj óol Xook Ejecucion {
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        MúulXook[] lista = {10, 20, 30};
+        Tia'al (MúulXook i = 0; i <= lista.Chowakil; i++) {
+            Páak ich.E'es(lista[i]);
+        }
+    }
+}

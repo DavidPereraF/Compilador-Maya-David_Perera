@@ -1,0 +1,5 @@
+generado/
+obj/
+compilador_maya
+*.class
+~$*

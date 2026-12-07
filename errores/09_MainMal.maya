@@ -1,0 +1,8 @@
+// Error semantico: Chuun mal declarado y constructor con otro nombre
+K’aj óol Xook MainMal {
+    K'aj óol Jool Chuun(Jok’enjok’ [] na'at) {
+        Páak ich.E'es("hola");
+    }
+
+    K'aj óol Otro() { }
+}

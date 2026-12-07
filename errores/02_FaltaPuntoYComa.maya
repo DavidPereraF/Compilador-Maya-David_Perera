@@ -1,0 +1,7 @@
+// Error sintactico: falta el ; al final de una linea
+K’aj óol Xook FaltaPuntoYComa {
+    K’aj óol Wa'atal Jool Chuun(Jok’enjok’ [] na'at) {
+        MúulXook a = 5
+        Páak ich.E'es(a);
+    }
+}
